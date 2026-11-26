@@ -12,7 +12,7 @@ export const PROFILE = {
   phoneHref: "tel:+916382799556",
   github: "https://github.com/DivyaPriya250413",
   linkedin: "https://www.linkedin.com/in/divya-priya2026",
-  resume: "/Divyapriya_SoftwareDeveloper.pdf",
+  resume: "/Divyapriya.pdf",
   resumeSummary:
     "Aspiring Software Developer with a basic foundation in Java, Cloud computing,SQL, HTML, CSS, JavaScript, React, Node.js, and MongoDB. Hands-on experience developing android application and web applications through academic projects and internships. Familiar with application development, debugging, database management, responsive web design, and Git/GitHub. Seeking to apply technical roles and contribute to real world projects.",
   degree: "B.Tech Information Technology",
