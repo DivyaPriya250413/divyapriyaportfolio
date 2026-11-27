@@ -17,7 +17,7 @@ export const PROFILE = {
     "Aspiring Software Developer with a basic foundation in Java, Cloud computing,SQL, HTML, CSS, JavaScript, React, Node.js, and MongoDB. Hands-on experience developing android application and web applications through academic projects and internships. Familiar with application development, debugging, database management, responsive web design, and Git/GitHub. Seeking to apply technical roles and contribute to real world projects.",
   degree: "B.Tech Information Technology",
   college: "EGS Pillay Engineering College",
-  cgpa: "8.5",
+  cgpa: "8.15",
   gradYear: "2026",
 } as const;
 
