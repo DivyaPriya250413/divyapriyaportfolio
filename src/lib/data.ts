@@ -44,7 +44,7 @@ export const SKILL_GROUPS: { family: string; skills: { name: string; sym: string
     { name: "SQL", sym: "Sq", logo: "sql" }, { name: "MongoDB", sym: "Mo", logo: "mongodb" } ] },
   //AWS Services: EC2, S3, IAM, Elastic Load Balancing (ELB), CloudFront
   { family: "Cloud Computing", skills: [ 
-    { name: "AWS", sym: "Aw", logo: "aws" } , { name: "EC2", sym: "EC", logo: "ec2" } , { name: "S3", sym: "S3", logo: "s3" } , { name: "IAM", sym: "IAM", logo: "iam" } , { name: "ELB", sym: "ELB", logo: "elb" } , { name: "CloudFront", sym: "CF", logo: "cloudfront" } ] },
+    { name: "AWS", sym: "Aw", logo: "aws" } , { name: "EC2", sym: "EC", logo: "ec2" } , { name: "S3", sym: "S3", logo: "s3" } , { name: "IAM", sym: "IAM", logo: "iam" } , { name: "ELB", sym: "ELB", logo: "elb" } , { name: "CloudWatch", sym: "CW", logo: "cloudwatch" } , { name: "Lambda", sym: "La", logo: "lambda" } , { name: "Amplify", sym: "Am", logo: "amplify" }] },
     //AWS Management Console, PuTTY, PuTTYgen, Linux Bash Shell
     
     { family: "Tools", skills: [
@@ -83,24 +83,25 @@ export const PROJECTS: Project[] = [
     tech: ["Node.js", "MongoDB", "HTML5", "CSS3", "JavaScript"], ui: "shop",
   },
   {
-    id: "train-food-delivery", index: "03", title: "Train Food Delivery Application", kicker: "Android App · Jan 2025", date: "Jan 2025",
-    description: "Implemented user authentication, food menu management, order placement, and order tracking functionalities.",
+    id: "cloud-fun-facts-generator", index: "03", title: "Cloud Fun Facts Generator", kicker: "AWS Serverless Project · Nov 2026", date: "Nov 2026",
+    description: "Developed and deployed a serverless web application using AWS Lambda, API Gateway, DynamoDB, IAM, Amplify, and Amazon Bedrock (Claude AI). Integrated AI to generate engaging cloud facts, gaining hands-on experience in cloud architecture, API integration, database management, and deployment.",
     features: [
-      "User authentication", "Food menu management", "Order placement", "Order tracking",
-      "Real-time database", "Order status updates", "Delivery tracking", "Responsive Android UI" ],
-    tech: ["Java", "Android Studio", "Google Maps API"], ui: "order",
+      "Generates cloud-related fun facts using Amazon Bedrock (Claude AI)", "Retrieves and stores facts using Amazon DynamoDB", "Processes backend requests through AWS Lambda and API Gateway", "Deployed a responsive web application using AWS Amplify",
+       ],
+    tech: ["AWS Lambda", "API Gateway", "DynamoDB", "IAM", "AWS Amplify", "Amazon Bedrock"], ui: "order",
   },
 ];
 
 export const CERTIFICATIONS = [
-  { title: "Java bootcamp and basic of Java", issuer: "Lets Upgrade" },
-  { title: "DBMS part-1, HTML5, CSS3, JavaScript, Networking and Web Technology, and Prompt Engineering", issuer: "Infosys Springboard" },
-  { title: "Python 3.x and Java", issuer: "Skill Rack" },
+  { title: "DBMS part-1, HTML5, CSS3, JavaScript", issuer: "Infosys Springboard" },
+  { title: "Prompt Engineering", issuer: "Infosys Springboard" },
+  { title: "Networking and Web Technology", issuer: "Infosys Springboard" },
 ];
 
 export const BADGES = [
-  { title: "AWS Educate Getting Started with Storage - Training Badge", issuer: "Amazon Web Services Training and Certification" },
-  { title: "AWS Cloud Quest: Cloud Practitioner - Training Badge", issuer: "Amazon Web Services Training and Certification" },
+  { title: "AWS Knowledge: Cloud Essentials – Training Badge", issuer: "Amazon Web Services Training and Certification" },
+  { title: "AWS Cloud Quest – Cloud Practitioner", issuer: "Amazon Web Services" },
+  { title: "AWS Cloud Quest – Generative AI Practitioner", issuer: "Amazon Web Services" },
 ];
 
 export type Stop = { year: string; title: string; place: string; detail: string; kind: "Education" | "Internship" };
