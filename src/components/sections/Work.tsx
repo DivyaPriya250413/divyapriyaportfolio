@@ -86,12 +86,12 @@ function IllustrativeUI({ p }: { p: Project }) {
     </div>);
   return (
     <div className="ui">
-      <div className="bx"><span className="lb">Food menu</span><div className="sk" style={{ width: "75%" }} /><div className="sk" style={{ width: "45%" }} /></div>
+      <div className="bx"><span className="lb">Fun Facts</span><div className="sk" style={{ width: "75%" }} /><div className="sk" style={{ width: "45%" }} /></div>
       <div className="bx" style={{ flex: 1, justifyContent: "center" }}>
-        <span className="lb">Order tracking</span>
-        <div className="stp done"><b>✓</b>Order placement</div>
-        <div className="stp cur"><b>2</b>Status update</div>
-        <div className="stp"><b>3</b>Delivery tracking</div>
+        <span className="lb">Features</span>
+        <div className="stp done"><b>✓</b>AI-powered cloud facts generation</div>
+        <div className="stp cur"><b>2</b>Serverless backend</div>
+        <div className="stp"><b>3</b>Frontend deployed</div>
       </div>
     </div>);
 }
